@@ -83,3 +83,15 @@
 - 黄金用例章节：离散数学 命题逻辑2/集合与关系3/图论2；人工智能 搜索3/博弈2/贝叶斯网络2；
   算法设计与分析 分治3/动态规划4/贪心2/图算法3；大学英语 阅读2/写作2
 - 预实验用的是旧课程（概率论/操作系统/英语）；换课名不改变约束结构，彩排时用新课名复测一次
+
+## 步骤清单（每步完成打 tag；不按天排）
+0 骨架：目录 data/ agent/ web/ plans/，.gitignore 排除 .env
+1 数据：golden_input.json + golden_plan_ok.json + golden_plan_bad.json（手写，有确定答案）
+2 check.py：ok→0 违规，bad→预期违规（第 5 幕素材）
+3 第 1 幕存档：act1/mvp.html + prompt
+4 agent.py：生成→检查→反馈修复，每轮存 plans/plan_NNN.json，有最大轮数和超时
+5 web/index.html：分屏、标红、回放滑块，无 CDN，可离线回放
+6 input_v1.json（无打球）/ input_v2.json（周三打球），只差一处
+7 demo.sh：重置、跳幕（tag act1..act5）、离线回放
+8 git bundle → U 盘 → 笔记本 clone 跑通
+上台前：现场测试 + 串讲一遍
