@@ -1,0 +1,19 @@
+{"sessions": [
+  {"day": "周一", "slot": "上午", "course": "离散数学", "topic": "命题逻辑", "hours": 2},
+  {"day": "周一", "slot": "上午", "course": "离散数学", "topic": "集合与关系", "hours": 1},
+  {"day": "周一", "slot": "晚上", "course": "离散数学", "topic": "集合与关系", "hours": 2},
+  {"day": "周二", "slot": "上午", "course": "离散数学", "topic": "图论", "hours": 2},
+  {"day": "周二", "slot": "晚上", "course": "人工智能", "topic": "搜索", "hours": 2},
+  {"day": "周三", "slot": "上午", "course": "人工智能", "topic": "搜索", "hours": 1},
+  {"day": "周三", "slot": "上午", "course": "人工智能", "topic": "博弈", "hours": 2},
+  {"day": "周三", "slot": "下午", "course": "算法设计与分析", "topic": "分治", "hours": 2},
+  {"day": "周三", "slot": "晚上", "course": "人工智能", "topic": "贝叶斯网络", "hours": 2},
+  {"day": "周四", "slot": "下午", "course": "算法设计与分析", "topic": "分治", "hours": 1},
+  {"day": "周四", "slot": "下午", "course": "算法设计与分析", "topic": "动态规划", "hours": 2},
+  {"day": "周四", "slot": "晚上", "course": "算法设计与分析", "topic": "动态规划", "hours": 2},
+  {"day": "周五", "slot": "上午", "course": "算法设计与分析", "topic": "贪心", "hours": 2},
+  {"day": "周五", "slot": "上午", "course": "算法设计与分析", "topic": "图算法", "hours": 1},
+  {"day": "周五", "slot": "下午", "course": "大学英语", "topic": "阅读", "hours": 2},
+  {"day": "周六", "slot": "上午", "course": "算法设计与分析", "topic": "图算法", "hours": 2},
+  {"day": "周六", "slot": "晚上", "course": "大学英语", "topic": "写作", "hours": 2}
+]}

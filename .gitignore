@@ -1,3 +1,6 @@
 .env
 __pycache__/
 *.pyc
+act1/runs/
+act1/latest
+web/index.html
